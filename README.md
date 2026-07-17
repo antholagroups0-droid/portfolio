@@ -1,12 +1,26 @@
+# Anthola Group Portfolio
 
+Premium corporate website for **Anthola Group**, Kanchanpur, Nepal.
 
-## Run Locally
+Anthola Group is a diversified conglomerate with leadership across multiple sectors including travel, garments, retail, real estate, consumer goods, and wellness. This repository contains the official portfolio website, built with React, Tailwind CSS, Three.js, and Google Gemini AI integration.
 
-**Prerequisites:**  Node.js
+## Features
 
+- Immersive 3D background powered by Three.js and React Three Fiber
+- AI chatbot integration with Google Gemini
+- Sections for About, Services, Team, Testimonials, Gallery, and Contact
+- Responsive design with GSAP and Motion animations
+- Panchang (Hindu calendar) section
+- SEO management support
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Three.js + React Three Fiber
+- GSAP
+- Motion
+- Express (server)
+- Google Gemini AI
